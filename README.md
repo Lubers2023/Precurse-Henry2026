@@ -1,2 +1,4 @@
 # Precurse-Henry2026
-Repositorio de practica del año 2026
+
+"Este es un proyecto de como crear un repositorio y clonarlo desde
+Github-"
